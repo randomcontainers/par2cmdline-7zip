@@ -1,0 +1,5 @@
+# Generated from the combos section of randomcontainers/par2cmdline package.yml by randomcontainers/ci.
+# Do not edit; change package.yml in randomcontainers/par2cmdline instead.
+name: par2cmdline-7zip
+owner: par2cmdline
+with: [7zip]
